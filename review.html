@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Reviews</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+            color: white;
+            text-align: center;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+        .review-container {
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        .review {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        .review h3 {
+            margin: 0;
+            color: #ffcc00;
+        }
+        .review p {
+            margin: 5px 0;
+        }
+        .review-form input, .review-form textarea, .review-form select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: none;
+        }
+        .star-rating {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin: 10px 0;
+        }
+        .star {
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .submit-btn {
+            background: #ffcc00;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .submit-btn:hover {
+            background: #ff9900;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Movie Reviews</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="offers.html">Movie Offers</a></li>
+                <li><a href="review.html">Reviews</a></li>
+                
+                <li><a href="about.html">About Us</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <section class="review-container">
+        <h2>User Reviews</h2>
+        <div class="review">
+            <h3>John Doe</h3>
+            <p>⭐⭐⭐⭐☆</p>
+            <p>Amazing movie experience! The visuals were stunning.</p>
+            <p><strong>Genre:</strong> Action</p>
+        </div>
+        <div class="review">
+            <h3>Sarah Smith</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>Loved the storyline! Highly recommend watching.</p>
+            <p><strong>Genre:</strong> Drama</p>
+        </div>
+        <div class="review">
+            <h3>Mike Johnson</h3>
+            <p>⭐⭐⭐☆☆</p>
+            <p>Good, but the pacing was a bit slow.</p>
+            <p><strong>Genre:</strong> Thriller</p>
+        </div>
+    </section>
+    <section class="review-container">
+        <h2>Submit Your Review</h2>
+        <form class="review-form">
+            <input type="text" placeholder="Your Name" required>
+            <select required>
+                <option value="">Select Genre</option>
+                <option value="Action">Action</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Drama">Drama</option>
+                <option value="Horror">Horror</option>
+                <option value="Thriller">Thriller</option>
+            </select>
+            <div class="star-rating">
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+                <span class="star">⭐</span>
+            </div>
+            <textarea placeholder="Your Review" rows="4" required></textarea>
+            <button class="submit-btn" type="submit">Submit Review</button>
+        </form>
+    </section>
+</body>
+</html>

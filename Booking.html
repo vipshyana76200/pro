@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tickets</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+            color: white;
+            text-align: center;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+        .booking-form {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            width: 50%;
+            margin: 40px auto;
+            text-align: left;
+        }
+        .booking-form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-size: 18px;
+        }
+        .booking-form select, .booking-form input {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: none;
+        }
+        .book-btn {
+            background: #ffcc00;
+            color: black;
+            padding: 15px 40px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+        .book-btn:hover {
+            background: #ff9900;
+            transform: scale(1.1);
+        }
+        .info {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            width: 50%;
+            margin: 20px auto;
+            text-align: left;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Book Your Tickets</h1>
+       <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="offers.html"> Movie Offers </a></li>
+                 <li><a href="review.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="info">
+        <h2>Booking Information</h2>
+        <p>Select your preferred movie, date, and time slot to book your tickets easily. Ensure you check the details before confirming your booking.</p>
+        <p>For group bookings or special requests, please contact our support team.</p>
+        <p>Accepted payment methods: Credit Card, Debit Card, PayPal, and Digital Wallets.</p>
+    </section>
+    <section class="booking-form">
+        <form action="#" method="POST">
+            <label for="movie">Select Movie:</label>
+            <select id="movie" name="movie">
+                <option value="chhava">1. Chhava</option>
+                <option value="bhool_bhulaiyaa_3">2. Bhool Bhulaiyaa 3</option>
+                <option value="sanam_teri_kasam">3. Sanam Teri Kasam</option>
+                <option value="sita_ramam">4. Sita Ramam</option>
+            </select><label for="date">Select Date:</label>
+        <input type="date" id="date" name="date" required>
+        
+        <label for="time">Select Time:</label>
+        <select id="time" name="time">
+            <option value="2pm">2:00 PM</option>
+            <option value="5pm">5:00 PM</option>
+            <option value="8pm">8:00 PM</option>
+        </select>
+        
+        <label for="tickets">Number of Tickets:</label>
+        <input type="number" id="tickets" name="tickets" min="1" max="10" required>
+        
+        <button type="submit" class="book-btn">Confirm Booking</button>
+    </form>
+</section>
+<footer>
+    <p>&copy; 2025 Movie Ticket Booking. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

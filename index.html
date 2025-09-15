@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="description" content="" />
+        <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+        <meta name="generator" content="Hugo 0.98.0" />
+
+        <title>Movie Ticket Booking</title>
+
+        <link rel="canonical" href="https://getbootstrap.com/docs/5.2/examples/album/" />
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor"
+            crossorigin="anonymous" />
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+                background-size: 400% 400%;
+                animation: gradientBG 10s ease infinite;
+                color: white;
+                text-align: center;
+            }
+
+            @keyframes gradientBG {
+                0% {
+                    background-position: 0% 50%;
+                }
+
+                50% {
+                    background-position: 100% 50%;
+                }
+
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+
+            header {
+                background: rgba(0, 0, 0, 0.8);
+                padding: 20px;
+                font-size: 24px;
+                font-weight: bold;
+            }
+
+            nav ul {
+                list-style: none;
+                padding: 0;
+            }
+
+            nav ul li {
+                display: inline;
+                margin: 0 15px;
+            }
+
+            nav ul li a {
+                color: white;
+                text-decoration: none;
+                font-size: 18px;
+                transition: color 0.3s;
+            }
+
+            nav ul li a:hover {
+                color: #ffcc00;
+            }
+
+            .home {
+                padding: 60px;
+                font-size: 22px;
+                background: rgba(0, 0, 0, 0.6);
+                display: inline-block;
+                padding: 30px;
+                border-radius: 10px;
+            }
+
+            .now-showing {
+                margin-top: 40px;
+                padding: 20px;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .movie {
+                text-align: center;
+            }
+
+            .movie img {
+                width: 150px;
+                /* Reduced size */
+                height: auto;
+                border-radius: 10px;
+                display: block;
+                margin: 10px auto;
+            }
+
+            .booking-button {
+                margin-top: 30px;
+            }
+
+            .book-btn {
+                background: #ffcc00;
+                color: black;
+                padding: 15px 40px;
+                border: none;
+                font-size: 22px;
+                cursor: pointer;
+                border-radius: 8px;
+                transition: 0.3s;
+                box-shadow: 0 4px 8px rgba(255, 204, 0, 0.5);
+            }
+
+            .book-btn:hover {
+                background: #ff9900;
+                transform: scale(1.1);
+            }
+
+            footer {
+                background: rgba(0, 0, 0, 0.8);
+                padding: 15px;
+                margin-top: 50px;
+                font-size: 16px;
+            }
+        </style>
+
+    </head>
+
+    <body>
+        <header>
+            <h1>Movie Ticket Booking</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="booking.html">Book Tickets</a></li>
+                    <li><a href="about.html">About U</a></li>
+                    <li><a href="offers.html"> Movie Offers </a></li>
+                    <li><a href="review.html">Reviews</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="home">
+            <h2>Welcome to Movie Ticket Booking</h2>
+            <p>Book your favorite movies easily and quickly.</p>
+        </section>
+        <section class="now-showing">
+            <div class="movie">
+                <img src="Image/chhaava-1740113223.jpg" alt="CHHAAVA">
+                <h3>Chhaava</h3>
+                <p>Genre: Action | Duration: 2h 15m</p>
+                <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+            </div>
+            <div class="movie">
+                <img src="Image/MV5BYzJkNTI3OTItNzk0ZC00MTJILTk2ZTAtZTE4YjUxODE2MDU2XkEyXkFqcGc@._V1_.jpg"
+                    alt="Movie Title 2">
+                <h3>Bhool Bhulaiyaa 3 </h3>
+                <p>Genre: Comedy | Duration: 1h 50m</p>
+                <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+            </div>
+        </section>
+        <section class="booking-button">
+            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+        </section>
+        <footer>
+            <p>&copy; 2025 Movie Ticket Booking. All rights reserved.</p>
+        </footer>
+    </body>
+
+    </html>

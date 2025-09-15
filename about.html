@@ -1,0 +1,229 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Developers</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Dark Theme Background */
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000; /* Black Background */
+            color: white;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Header Section */
+        header {
+            background: #ff0000; /* Red Header for Contrast */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 28px;
+            font-weight: 500;
+            box-shadow: 0 4px 10px rgba(255, 0, 0, 0.5);
+            animation: slideIn 1s ease-out;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background: #111;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(255, 0, 0, 0.3);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            margin: 5px;
+            border-radius: 5px;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        nav a:hover {
+            background: #ff0000;
+            transform: scale(1.1);
+        }
+
+        /* Content Section */
+        .content {
+            text-align: center;
+            padding: 40px 20px;
+            flex-grow: 1;
+        }
+
+        .content h2 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #ff0000; /* Red Title */
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Developers Section */
+        .developers {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .developer {
+            background: #222;
+            padding: 20px;
+            width: 320px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            transform: translateY(20px);
+            opacity: 0;
+            animation: fadeUp 1.5s forwards;
+            color: white;
+        }
+
+        .developer:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .developer:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+
+        .developer img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .developer:hover img {
+            transform: scale(1.1);
+        }
+
+        .developer h3 {
+            margin-top: 80px;
+            font-size: 22px;
+            font-weight: 600;
+            color: #ff0000;
+        }
+
+        .developer p {
+            font-size: 16px;
+            color: #ddd;
+        }
+
+        /* Footer Section */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 16px;
+            animation: slideIn 1s ease-out;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(-50px); }
+            to { transform: translateY(0); }
+        }
+
+        @keyframes fadeUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header { font-size: 24px; padding: 15px 0; }
+            nav a { font-size: 16px; padding: 10px 15px; }
+            .content h2 { font-size: 28px; }
+            .developers { gap: 20px; }
+            .developer { width: 280px; }
+        }
+
+        @media (max-width: 480px) {
+            header { font-size: 22px; padding: 10px 0; }
+            nav a { font-size: 14px; padding: 8px; }
+            .content h2 { font-size: 24px; }
+            .developer { width: 95%; padding: 15px; }
+            footer { font-size: 14px; padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Movie Ticket Booking</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="booking.html">Book Tickets</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="offers.html"> Movie Offers </a></li>
+             <li><a href="review.html">Reviews</a></li>
+        </ul>
+    </nav>
+
+    <!-- Content Section -->
+    <div class="content">
+        <h2>Meet the Developers</h2>
+        <div class="developers">
+            <div class="developer">
+                <img src="Image/Develore1.jpg" alt="Developer 1">
+                <h3> Vijay Giram</h3>
+                <p>Hello! I am vijay giram, a passionate web developer specializing in front-end technologies. I enjoy creating interactive and engaging websites.</p>
+                <p><strong>Education:</strong> BSc in Computer Science</p>
+                <p><strong>Email:</strong> vijaygiram@gmail.com</p>
+            </div>
+            
+            <div class="developer">
+                <img src="Image/Develore2.jpg" alt="Developer 2">
+                <h3> Bhushan Jadhav </h3>
+                <p>Hi! I am bhushan jadhav, a dedicated developer with a strong focus on UI/UX design and website performance optimization.</p>
+                <p><strong>Education:</strong> BSc in Computer Science</p>
+                <p><strong>Email:</strong> bhushanjadhav@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Movie Ticket Booking. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+

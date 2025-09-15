@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offers & Discounts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            color: white;
+            text-align: center;
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+        .offers {
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            width: 90%;
+            max-width: 800px;
+        }
+        .offer-box {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            margin: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(255, 204, 0, 0.5);
+            transition: transform 0.3s ease-in-out, opacity 0.5s;
+            opacity: 1;
+        }
+        .offer-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(255, 204, 0, 0.7);
+        }
+        .claim-btn {
+            background: #ffcc00;
+            color: black;
+            padding: 10px 30px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .claim-btn:hover {
+            background: #ff9900;
+            transform: scale(1.1);
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            margin-top: 50px;
+            font-size: 16px;
+        }
+        .highlight-offer {
+            border: 2px solid #ffcc00;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 10px rgba(255, 204, 0, 0.7); }
+            50% { box-shadow: 0 0 20px rgba(255, 204, 0, 1); }
+            100% { box-shadow: 0 0 10px rgba(255, 204, 0, 0.7); }
+        }
+        .offer-box p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Offers & Discounts</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="booking.html">Book Tickets</a></li>
+                <li><a href="about.html">About Us</a></li>
+              <li><a href="offers.html"> Movie Offers </a></li>
+                 <li><a href="review.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="offers">
+        <h2>Exclusive Movie Ticket Offers</h2>
+        <div class="offer-box highlight-offer">
+            <h3>Limited Time Deal</h3>
+            <p>Use promo code <strong>FLASH25</strong> to get 25% off your next ticket purchase!</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+        <div class="offer-box">
+            <h3>Weekend Special</h3>
+            <p>Get 20% off on all movie tickets booked for the weekend!</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+        <div class="offer-box">
+            <h3>Buy 1 Get 1 Free</h3>
+            <p>Book one ticket and get another free for select movies.</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+        <div class="offer-box">
+            <h3>Student Discount</h3>
+            <p>Students get 15% off on movie tickets with a valid ID.</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+        <div class="offer-box">
+            <h3>Family Discount</h3>
+            <p>Get 25% off when booking 4 or more tickets!</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+        <div class="offer-box">
+            <h3>Early Bird Special</h3>
+            <p>Book your tickets before noon and get 30% off!</p>
+            <a href="claim.html" class="claim-btn">Claim Offer</a>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Movie Ticket Booking. All rights reserved.</p>
+    </footer>
+</body>
+</html>
